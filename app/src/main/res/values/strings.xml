@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حربي TV</string>
+    <string name="nav_search">بحث سريع</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_show_all">إظهار الكل</string>
+    <string name="nav_movies">الأفلام</string>
+    <string name="nav_series">المسلسلات</string>
+    <string name="nav_anime">الأنمي</string>
+    <string name="nav_ar_only">مترجم / مدبلج</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="btn_refresh">تحديث الإصدارات</string>
+    <string name="btn_show_all">إظهار الكل (الأحدث أولاً)</string>
+    <string name="btn_save">+ حفظ</string>
+    <string name="btn_saved">✓ محفوظ</string>
+    <string name="btn_phone_text">بحث من الهاتف</string>
+    <string name="btn_apply">بحث</string>
+    <string name="hint_text">ابحث باسم فيلم أو مسلسل أو أنمي...</string>
+    <string name="sec_latest">أحدث الإصدارات (الأحدث أولاً)</string>
+    <string name="sec_ar">مترجم أو مدبلج بالعربي</string>
+</resources>

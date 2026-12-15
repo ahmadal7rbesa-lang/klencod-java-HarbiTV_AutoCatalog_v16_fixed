@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HarbiTVLite" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:layoutDirection">rtl</item>
+    </style>
+</resources>

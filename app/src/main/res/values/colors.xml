@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D1320</color>
+    <color name="panel_dark">#131C2E</color>
+    <color name="card_bg">#182238</color>
+    <color name="card_focused">#1F2E4A</color>
+    <color name="gold">#F5B82E</color>
+    <color name="badge_ar">#1E8E5A</color>
+    <color name="text_white">#F8FAFC</color>
+    <color name="text_muted">#9AA8C2</color>
+    <color name="border_subtle">#2C3E5E</color>
+</resources>
